@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Alyssandra Lane 👋
 
-<!--
-**Sunset005/Sunset005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **College student** studying Computer Science at Auburn University 
+💻 Currently learning **Python**, **Java**, and exploring **web development**  
+🚀 Working on a personal portfolio website and classic games like **Snake**  
+🌱 Always looking to learn new skills and build cool projects  
+📫 Reach me: kaneally134@gmail.com | [LinkedIn profile] | [GitHub profile]
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+- Python (intro level)
+- Java (intro level)
+- Learning: HTML, CSS, JavaScript
+
+## 📂 Projects
+
+- **Personal Portfolio Website** (in progress)
+- **Snake Game** (coming soon!)
+
+## ⚡ Fun Fact
+
+- I began playing Halo at 8 years old with my dad
+- I've played over 600+ hours in Skyrim
+- I'm interested in Indie game development
